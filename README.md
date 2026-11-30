@@ -7536,6 +7536,7 @@
 
 ## C++
 
+* 【2026-11-30】[Jetsku / KytyPS5](https://github.com/Jetsku/KytyPS5) - Experimental KytyPS5 U59 with merged shader and renderer fixes; complete sanitized main history and Windows releases.
 * 【2026-11-19】[intrinsic-ai / intrinsic-core](https://github.com/intrinsic-ai/intrinsic-core) - Intrinsic Core™ provides an open, local runtime, SDK, and hardware agnostic, real-time control framework for industrial robotics.
 * 【2026-11-18】[incoai / splash](https://github.com/incoai/splash) - A local inference engine for Apple silicon, built around the model.
 * 【2026-11-17】[clice-io / clice](https://github.com/clice-io/clice) - A C/C++, Objective-C and CUDA language server built on Clang: crash-isolated worker processes, C++20 modules and compilation contexts out of the box, plus a CLI to index, query and refactor whole projects.
@@ -10812,6 +10813,7 @@
 
 ## Unknown
 
+* 【2026-11-30】[yangbin1322 / hongguo-player](https://github.com/yangbin1322/hongguo-player) - 红果短剧电脑版 · 不用安卓模拟器，直接在 Windows / macOS 上刷红果短剧 · 国内下载: hongguo.235698.xyz · 打不开用蓝奏云 (无需密码): wwalp.lanzout.com/b0rbj88ji
 * 【2026-11-19】[punkpeye / awesome-remote-mcp-servers](https://github.com/punkpeye/awesome-remote-mcp-servers) - A collection of remote MCP servers.
 * 【2026-11-18】[jdnei / JiChangTuiJian](https://github.com/jdnei/JiChangTuiJian) - 2026最新好用的机场推荐与节点分享
 * 【2026-11-17】[nowork-studio / notfair-plugin](https://github.com/nowork-studio/notfair-plugin) - Open-source SEO, GEO, and marketing skills for AI agents.
