@@ -7,6 +7,8 @@
 
 ## All language
 
+* 【2026-12-04】[thesysdev / openui](https://github.com/thesysdev/openui) - The Open Standard for Generative UI
+* 【2026-12-04】[ravindu644 / Droidspaces-OSS](https://github.com/ravindu644/Droidspaces-OSS) - A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty
 * 【2026-11-19】[mjmirza / app-store-compliance](https://github.com/mjmirza/app-store-compliance) - Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 117 documented rejection patterns and fixes, privacy manifest and Data safety checks, 95 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.
 * 【2026-11-16】[google-research / paper-orchestra](https://github.com/google-research/paper-orchestra) - PaperOrchestra is a multi-agent framework for automated AI research paper writing.
 * 【2026-11-14】[ag-ui-protocol / ag-ui](https://github.com/ag-ui-protocol/ag-ui) - AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
@@ -2907,6 +2909,7 @@
 
 ## Python
 
+* 【2026-12-04】[nextlevelbuilder / ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) - An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
 * 【2026-11-23】[samuelgursky / davinci-resolve-mcp](https://github.com/samuelgursky/davinci-resolve-mcp) - MCP server integration for DaVinci Resolve Studio
 * 【2026-11-19】[awslabs / cli-agent-orchestrator](https://github.com/awslabs/cli-agent-orchestrator) - Multi-agent orchestration for AI coding CLIs — Claude Code, Kiro, Codex, and more, coordinated in isolated tmux sessions
 * 【2026-11-19】[FlashML-org / FreeVideo](https://github.com/FlashML-org/FreeVideo) - Make videos on the computer you already own. FreeVideo runs MiniMax H3 in as little as 8 GB of VRAM and 16 GB of RAM, and adapts its acceleration path to your hardware.
@@ -4782,6 +4785,7 @@
 
 ## Javascript
 
+* 【2026-12-04】[Parcha-ai / agentrun](https://github.com/Parcha-ai/agentrun) - AgentRun is an open-source agent operating system that supercharges your agents. It adds self-improvement, durable execution and a control plane on top of your choice of agent harness, compute and models. Your agents become smarter, more fault-tolerant, and use fewer tokens with every run.
 * 【2026-11-25】[qqxpee / antigravity2-cn](https://github.com/qqxpee/antigravity2-cn) - 🚀 Antigravity 2.0 Chinese Localization Suite & Injector. 专为 2.0 新版 Electron 架构量身定制的零依赖中文汉化包。基于 ASAR 物理层动态包注入机制，完美汉化界面、系统菜单、任务栏托盘及设置面板，支持一键极速安装与无痕还原。
 * 【2026-11-19】[micromatch / picomatch](https://github.com/micromatch/picomatch) - Blazing fast and accurate glob matcher written JavaScript, with no dependencies and full support for standard and extended Bash glob features, including braces, extglobs, POSIX brackets, and regular expressions. Used by GraphQL, Jest, Astro, Snowpack, Storybook, bulma, Serverless, fdir, Netlify, AWS Amplify, Revogrid, rollup, routify, open-wc, i…
 * 【2026-11-18】[qwdwqfwq / topconf-paper-figure-gallery](https://github.com/qwdwqfwq/topconf-paper-figure-gallery) - 3,516 curated Figure 1 / teasers from ICLR, ICML, NeurIPS, CVPR, ACL, AAAI (2023-2026), with tier badges and FigureForge retrieval-augmented figure drafting
@@ -5860,6 +5864,7 @@
 
 ## Go
 
+* 【2026-12-04】[jiwoochris / artex-global](https://github.com/jiwoochris/artex-global) - Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)
 * 【2026-11-26】[egoist / mygo](https://github.com/egoist/mygo) - Develop desktop apps with native UI or web frontend in Go
 * 【2026-11-19】[datazip-inc / olake-go](https://github.com/datazip-inc/olake-go) - OLake Go: open-source replication from databases, Kafka and S3 to Apache Iceberg and Parquet. Sources: Postgres, MySQL, MongoDB, Oracle, MSSQL, DB2, Kafka, S3. Formerly datazip-inc/olake. Table maintenance lives in datazip-inc/olake-fusion.
 * 【2026-11-17】[basketikun / chatgpt2api](https://github.com/basketikun/chatgpt2api) - ChatGPT 官网接口纯协议逆向实现，Go 语言编写，高并发、低内存、高性能。指纹级请求还原，支持 GPT-Image-2.6 生图/改图、GIF 动图、文本模型与语音合成/转写，兼容 OpenAI 接口协议，在线批量生图，号池管理，支持导入 CPA、sub2api 号池，可接入 Cherry Studio、New API 等软件
@@ -6746,6 +6751,8 @@
 
 ## C
 
+* 【2026-12-04】[facebookincubator / muse-gadget-sdk](https://github.com/facebookincubator/muse-gadget-sdk) - Open source SDK to build Muse gadgets
+* 【2026-12-04】[Gamer92000 / echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist) - Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.
 * 【2026-11-28】[ESPARGOS / esp-sdr](https://github.com/ESPARGOS/esp-sdr) - ESP-SDR uses the undocumented raw I/Q capture functionality of ESP32 family chips to turn them into (low-duty-cycle) Software Defined Radios
 * 【2026-11-25】[CroqueMr / libreelec-CB1](https://github.com/CroqueMr/libreelec-CB1) - LibreELEC with High Quality Dolby Vision & HDR10+ support for Intel, AMD, Nvidia, and more
 * 【2026-11-19】[LiberNT / LiberNT](https://github.com/LiberNT/LiberNT) - A free Windows-compatible Operating System
@@ -8309,6 +8316,7 @@
 
 ## C#
 
+* 【2026-12-04】[RixyPow / netzapret](https://github.com/RixyPow/netzapret) - Сетевой мультитул для обхода блокировок: гибкая настройка связки запрет + впн для каждого домена.
 * 【2026-11-19】[dlsandy / Transub-Player](https://github.com/dlsandy/Transub-Player) - Open a video. Subtitles follow. Windows player with live dual-language subtitles.
 * 【2026-11-07】[ItsJokerZz / FPKGi](https://github.com/ItsJokerZz/FPKGi) - FPKGi is an open-source clone of the PKGi homebrew by Bucanero for PSP, Vita, and PS3. It retains the beloved functionality, UI, background image, and music while bringing the experience back to the latest console generations. It supports custom fake package (FPKG) content via .json files & more! It's ideal for game preservation and personal use.
 * 【2026-11-06】[MoFeng2223 / BrimDeck](https://github.com/MoFeng2223/BrimDeck) - A Dynamic Island for Windows 11 with AI coding tool quotas, usage tracking, music controls, and more.
@@ -9098,6 +9106,8 @@
 
 ## Html
 
+* 【2026-12-04】[jasonku09 / grill-with-ui](https://github.com/jasonku09/grill-with-ui) - Agent-agnostic skill: run a grilling design interview on a local browser page instead of the terminal
+* 【2026-12-04】[Ale7208 / Geometry-Dash-Webport](https://github.com/Ale7208/Geometry-Dash-Webport) - Geometry Dash Webport. Play directly in your browser without installing the original game. Offline play is supported with a downloaded copy. Bug reports and feedback are welcome! Read README.md for more information.
 * 【2026-11-25】[paullarionov / claude-certified-architect](https://github.com/paullarionov/claude-certified-architect) - This repository contains study materials for the **Claude Certified Architect — Foundations** certification.
 * 【2026-11-14】[jephersonRD / PC-Free](https://github.com/jephersonRD/PC-Free) - ☁️ Free Windows 10 Cloud Desktop - Run Windows in your browser without installation | Self-hosted virtual PC
 * 【2026-11-14】[wdcpclover / ai4paper](https://github.com/wdcpclover/ai4paper) - PDF 全文翻译，保留排版双语对照 · 2.4 亿文献检索一键入库 · 文库知识库问答 · AI 精读论文、综述与思维导图 · 列表直显期刊分区 / 中科院 / JCR / 影响因子 · 免插件网页版 app.ai4paper.pro · 适配 Zotero 7–10
@@ -10813,6 +10823,7 @@
 
 ## Unknown
 
+* 【2026-12-04】[Ryze-AI-Adgent / marketing-engineering-skills](https://github.com/Ryze-AI-Adgent/marketing-engineering-skills) - Claude skills for marketing: 49 free marketing skills for Claude Code and claude.ai (Google Ads, Meta Ads, SEO, AI visibility) + the Ryze Google Ads MCP / Meta Ads MCP: claude mcp add ryze --transport http https://connector.get-ryze.ai/mcp
 * 【2026-11-30】[yangbin1322 / hongguo-player](https://github.com/yangbin1322/hongguo-player) - 红果短剧电脑版 · 不用安卓模拟器，直接在 Windows / macOS 上刷红果短剧 · 国内下载: hongguo.235698.xyz · 打不开用蓝奏云 (无需密码): wwalp.lanzout.com/b0rbj88ji
 * 【2026-11-19】[punkpeye / awesome-remote-mcp-servers](https://github.com/punkpeye/awesome-remote-mcp-servers) - A collection of remote MCP servers.
 * 【2026-11-18】[jdnei / JiChangTuiJian](https://github.com/jdnei/JiChangTuiJian) - 2026最新好用的机场推荐与节点分享
