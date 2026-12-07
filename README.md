@@ -7,6 +7,7 @@
 
 ## All language
 
+* 【2026-12-07】[jesdga95 / basalt](https://github.com/jesdga95/basalt) - Local inference engine optimized for NVIDIA Blackwell
 * 【2026-12-06】[RinDig / icm-architect](https://github.com/RinDig/icm-architect) - Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one
 * 【2026-12-05】[Niko1221 / Strata](https://github.com/Niko1221/Strata) - Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
 * 【2026-12-05】[ArnasDon / wacrm](https://github.com/ArnasDon/wacrm) - Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.
@@ -8329,6 +8330,7 @@
 
 ## C#
 
+* 【2026-12-07】[VlcekM / MeitouClient](https://github.com/VlcekM/MeitouClient) - Open-source reimplementation of the Kenshi engine in C# / .NET 10 using a custom Vulkan renderer. Needs your own copy of Kenshi.
 * 【2026-12-06】[selvoxel / corestrap](https://github.com/selvoxel/corestrap) - An alternative bootstrapper for Roblox with a bunch of extra features (formerly known as Bloxstrap)
 * 【2026-12-06】[FroggMaster / CreamInstaller](https://github.com/FroggMaster/CreamInstaller) - Automatically finds all installed Steam, Epic and Ubisoft games with their respective DLC-related DLL locations on the user's computer, parses SteamCMD, Steam Store and Epic Games Store for user-selected games' DLCs, then provides a very simple graphical interface utilizing the gathered information for the maintenance of DLC unlockers.
 * 【2026-12-06】[clockworklabs / BitCraftPublic](https://github.com/clockworklabs/BitCraftPublic) - The open source server code for the BitCraft MMORPG
