@@ -7,6 +7,7 @@
 
 ## All language
 
+* 【2026-12-12】[KKKKhazix / khazix-skills](https://github.com/KKKKhazix/khazix-skills) - 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents
 * 【2026-12-11】[zed-industries / gpui](https://github.com/zed-industries/gpui) - A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
 * 【2026-12-11】[MiniMax-AI / minimax-code](https://github.com/MiniMax-AI/minimax-code) - MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints
 * 【2026-12-10】[hindsightai / hindsight](https://github.com/hindsightai/hindsight) - Hindsight: Agent Memory That Learns
@@ -2922,6 +2923,8 @@
 
 ## Python
 
+* 【2026-12-12】[google-research / harness2](https://github.com/google-research/harness2) - 
+* 【2026-12-12】[usemoss / moss](https://github.com/usemoss/moss) - Low-latency LLM inference with built-in retrieval for voice, web, and long-running agents. Python, TypeScript, and an OpenAI-compatible API.
 * 【2026-12-11】[majidmanzarpour / threejs-game-skills](https://github.com/majidmanzarpour/threejs-game-skills) - Agent skills for building playable, polished Three.js browser games with gameplay, AAA-style graphics, UI, QA, and optional AI-generated 3D, image, and audio assets.
 * 【2026-12-08】[jaredpalmer / kev](https://github.com/jaredpalmer/kev) - Jev-like family of decision models built on top of Qwen3.5/3.8 you can train and run on your own
 * 【2026-12-08】[ffroliva / gflow-cli](https://github.com/ffroliva/gflow-cli) - MCP server and CLI for Google Flow: generate Veo 3.1 and Omni video and Nano Banana / Imagen images from Claude Code, Claude Desktop, Cursor, VS Code, Codex or the terminal. Free, MIT, on PyPI. 中文文档: README.zh-CN.md. Independent project, not affiliated with Google.
@@ -5884,6 +5887,11 @@
 
 ## Go
 
+* 【2026-12-12】[yetone / magpie](https://github.com/yetone/magpie) - Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.
+* 【2026-12-12】[HelixDB / helix-foundry](https://github.com/HelixDB/helix-foundry) - Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.
+* 【2026-12-12】[RuoJi6 / ARTEX](https://github.com/RuoJi6/ARTEX) - Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.
+* 【2026-12-12】[BaaRai / ARTEX](https://github.com/BaaRai/ARTEX) - ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
+* 【2026-12-12】[GitHubSecurityLab / gh-secure](https://github.com/GitHubSecurityLab/gh-secure) - A GitHub CLI extension to enable security features on repositories following best practices from GitHub Security Lab.
 * 【2026-12-11】[bex-co / bex](https://github.com/bex-co/bex) - The open-source Render alternative — AI-native. Git push → build → deploy on your own infrastructure; agents are first-class users.
 * 【2026-12-08】[jundizhou / easy-stock](https://github.com/jundizhou/easy-stock) - A股 AI 投研
 * 【2026-12-05】[grafana / agento11y](https://github.com/grafana/agento11y) - Actually Useful Agent Observability
@@ -8351,6 +8359,7 @@
 
 ## C#
 
+* 【2026-12-12】[Sonder9999 / better-petit-planet](https://github.com/Sonder9999/better-petit-planet) - BetterPP 更好的星布谷地 — 《星布谷地》(Petit Planet) 免费开源桌面工具箱：自动拾取、好星友市集、Gameta百科图鉴、MIDI自动演奏与悬浮谱面、YOLO11自动钓鱼/砍树/采花、地图扫描
 * 【2026-12-11】[KnifeLemon / Filee](https://github.com/KnifeLemon/Filee) - Free, open-source file converter. Convert 300+ formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed..
 * 【2026-12-08】[1848639272 / AzurAssistant](https://github.com/1848639272/AzurAssistant) - 蔚蓝助手（AzurAssistant）是一款基于计算机视觉的《蓝色星原：旅谣》自动化辅助，通过图像识别、OCR 与模拟键鼠操作，处理日常领奖、副本挑战、剧情与采集交互，并提供地图定位和路线管理。
 * 【2026-12-07】[VlcekM / MeitouClient](https://github.com/VlcekM/MeitouClient) - Open-source reimplementation of the Kenshi engine in C# / .NET 10 using a custom Vulkan renderer. Needs your own copy of Kenshi.
