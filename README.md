@@ -7,6 +7,7 @@
 
 ## All language
 
+* 【2026-12-13】[twobirdsfly / Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) - 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls
 * 【2026-12-12】[KKKKhazix / khazix-skills](https://github.com/KKKKhazix/khazix-skills) - 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents
 * 【2026-12-11】[zed-industries / gpui](https://github.com/zed-industries/gpui) - A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
 * 【2026-12-11】[MiniMax-AI / minimax-code](https://github.com/MiniMax-AI/minimax-code) - MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints
@@ -2268,6 +2269,7 @@
 
 ## Java
 
+* 【2026-12-13】[KyleBeep / Legacy-Connector](https://github.com/KyleBeep/Legacy-Connector) - Run unmodified legacy Forge mods on NeoForge 1.21.1: 1.7.10, 1.12.2 and 1.6.4 (beta); 1.2.5, 1.5.2, 1.4.7, 1.20.1 and Beta 1.7.3 (alpha). Translated at load time.
 * 【2026-12-10】[ghorbelhamdi / buddy-android](https://github.com/ghorbelhamdi/buddy-android) - Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Gemini (Antigravity CLI) or Grok use your phone for you — read the screen, tap, type. Runs on your own plan, open source, no root, no adb, no PC.
 * 【2026-12-08】[Leviidev / Husk](https://github.com/Leviidev/Husk) - Run Android on iOS. Natively or Emulated.
 * 【2026-12-05】[MorpheApp / morphe-patches](https://github.com/MorpheApp/morphe-patches) - Morphe Patches
@@ -4807,6 +4809,8 @@
 
 ## Javascript
 
+* 【2026-12-13】[bohr109 / cs329z-learning-notes](https://github.com/bohr109/cs329z-learning-notes) - Unofficial community study wiki for Stanford's CS 329Z: lecture guides, field notes, and study paths for building, testing, and debugging AI agents.
+* 【2026-12-13】[piotrmocko / mzd-v74-tweaks](https://github.com/piotrmocko/mzd-v74-tweaks) - Modifications of Mazda MZD Connect infotainment system version 74.00.324
 * 【2026-12-11】[rorygallagher2024 / glasshouse](https://github.com/rorygallagher2024/glasshouse) - For rooted LG webOS TVs: a live dashboard, privacy control, debloating, an ad & telemetry blocker, replacement home screen, and custom screensavers. Runs on the TV itself. Includes an optional Home Assistant MQTT bridge for smart home control.
 * 【2026-12-04】[Parcha-ai / agentrun](https://github.com/Parcha-ai/agentrun) - AgentRun is an open-source agent operating system that supercharges your agents. It adds self-improvement, durable execution and a control plane on top of your choice of agent harness, compute and models. Your agents become smarter, more fault-tolerant, and use fewer tokens with every run.
 * 【2026-11-25】[qqxpee / antigravity2-cn](https://github.com/qqxpee/antigravity2-cn) - 🚀 Antigravity 2.0 Chinese Localization Suite & Injector. 专为 2.0 新版 Electron 架构量身定制的零依赖中文汉化包。基于 ASAR 物理层动态包注入机制，完美汉化界面、系统菜单、任务栏托盘及设置面板，支持一键极速安装与无痕还原。
@@ -5887,6 +5891,7 @@
 
 ## Go
 
+* 【2026-12-13】[wpsec / ARTEX-Pro](https://github.com/wpsec/ARTEX-Pro) - AI 自主渗透测试系统｜百度“agent+”攻防挑战赛冠军项目 作者已停止维护该项目，仓库保存了最后一版源码，分支为：artex-native-backup。Docker 镜像与预编译 Release 均已不可用，请按照下方说明从源码在本地构建容器并运行，当前为ARTEX-Pro迭代版。
 * 【2026-12-12】[yetone / magpie](https://github.com/yetone/magpie) - Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.
 * 【2026-12-12】[HelixDB / helix-foundry](https://github.com/HelixDB/helix-foundry) - Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.
 * 【2026-12-12】[RuoJi6 / ARTEX](https://github.com/RuoJi6/ARTEX) - Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.
@@ -6784,6 +6789,7 @@
 
 ## C
 
+* 【2026-12-13】[isod89 / sloop-fm1](https://github.com/isod89/sloop-fm1) - A live groovebox firmware for the M-VAVE FM-1
 * 【2026-12-10】[dikeckaan / mu300-linux](https://github.com/dikeckaan/mu300-linux) - Linux (Ubuntu 24.04/26.04 or OpenWrt) next to Android on the ZTE F50 / MU300 and U30 Air 5G hotspots (Unisoc T760 / UMS9620): installer, vendor 5.4 and mainline 6.18 / 7.3 kernels, 5G modem, Wi-Fi, battery, LEDs, NFC, findings
 * 【2026-12-10】[mstewart248 / Q2RTX-MOD](https://github.com/mstewart248/Q2RTX-MOD) - Quake2 RTX
 * 【2026-12-10】[armory3d / armory](https://github.com/armory3d/armory) - 3D Graphics Creation Tools
@@ -8359,6 +8365,8 @@
 
 ## C#
 
+* 【2026-12-13】[jakobkhansen / SilksongAndroid](https://github.com/jakobkhansen/SilksongAndroid) - Hollow Knight: Silksong Dual-Screen Android port (+Steam/GoG integration)
+* 【2026-12-13】[nats-io / nats.net](https://github.com/nats-io/nats.net) - Async .NET client for NATS: pub/sub, request/reply, JetStream, KV, Object Store, Services
 * 【2026-12-12】[Sonder9999 / better-petit-planet](https://github.com/Sonder9999/better-petit-planet) - BetterPP 更好的星布谷地 — 《星布谷地》(Petit Planet) 免费开源桌面工具箱：自动拾取、好星友市集、Gameta百科图鉴、MIDI自动演奏与悬浮谱面、YOLO11自动钓鱼/砍树/采花、地图扫描
 * 【2026-12-11】[KnifeLemon / Filee](https://github.com/KnifeLemon/Filee) - Free, open-source file converter. Convert 300+ formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed..
 * 【2026-12-08】[1848639272 / AzurAssistant](https://github.com/1848639272/AzurAssistant) - 蔚蓝助手（AzurAssistant）是一款基于计算机视觉的《蓝色星原：旅谣》自动化辅助，通过图像识别、OCR 与模拟键鼠操作，处理日常领奖、副本挑战、剧情与采集交互，并提供地图定位和路线管理。
@@ -9157,6 +9165,7 @@
 
 ## Html
 
+* 【2026-12-13】[Vxtzq / CrowdGPT](https://github.com/Vxtzq/CrowdGPT) - CrowdGPT is an opensource framework that aims to train AI without any datacenters
 * 【2026-12-11】[open-knowledge-format / open-knowledge-format](https://github.com/open-knowledge-format/open-knowledge-format) - 
 * 【2026-12-08】[ZWD11 / house-plan-designer](https://github.com/ZWD11/house-plan-designer) - 一张户型图，一句话，Agent 就把它还原成可 2D/3D 直接设计的装修设计器网页（单文件 HTML，离线可用）。适用于任何支持 Skill 的 Agent｜注：要想达到满血效果不推荐使用诸如豆包等大模型
 * 【2026-12-08】[Vincentwei1021 / video-talkcraft](https://github.com/Vincentwei1021/video-talkcraft) - Agent skill that turns Claude Code / Codex into a motion-design studio for voiceover-driven explainer videos — word-level voiceover sync, 109 motion recipe cards, an anti-slideshow camera system, Remotion rendering.
@@ -10882,6 +10891,8 @@
 
 ## Unknown
 
+* 【2026-12-13】[XiaomingX / indie-hacker-tools-plus](https://github.com/XiaomingX/indie-hacker-tools-plus) - 为独立开发者准备的精选技术栈和工具仓库来了！这里有你最需要的工具，帮你提升开发效率、节约成本，最重要的是——这些工具都是市场上热门的，经过验证的。🚀A curated collection of tech stacks and tools tailored for independent developers is here! these are proven, popular tools widely used in the industry. 🚀
+* 【2026-12-13】[smixs / visual-skills](https://github.com/smixs/visual-skills) - AI film director skills for agents: cinematic dramaturgy (Murch, blocking, montage) + exact prompt syntax for Seedance 2.5, Kling 3.0 Turbo/Omni, Veo 3.1, Nano Banana 2, GPT Image 2.5.
 * 【2026-12-04】[Ryze-AI-Adgent / marketing-engineering-skills](https://github.com/Ryze-AI-Adgent/marketing-engineering-skills) - Claude skills for marketing: 49 free marketing skills for Claude Code and claude.ai (Google Ads, Meta Ads, SEO, AI visibility) + the Ryze Google Ads MCP / Meta Ads MCP: claude mcp add ryze --transport http https://connector.get-ryze.ai/mcp
 * 【2026-11-30】[yangbin1322 / hongguo-player](https://github.com/yangbin1322/hongguo-player) - 红果短剧电脑版 · 不用安卓模拟器，直接在 Windows / macOS 上刷红果短剧 · 国内下载: hongguo.235698.xyz · 打不开用蓝奏云 (无需密码): wwalp.lanzout.com/b0rbj88ji
 * 【2026-11-19】[punkpeye / awesome-remote-mcp-servers](https://github.com/punkpeye/awesome-remote-mcp-servers) - A collection of remote MCP servers.
