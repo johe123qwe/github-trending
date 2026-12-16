@@ -7,6 +7,7 @@
 
 ## All language
 
+* 【2026-12-16】[danieldaeschle / rusty-teams](https://github.com/danieldaeschle/rusty-teams) - A fast, native Microsoft Teams chat client.
 * 【2026-12-15】[horizon-rust / horizon](https://github.com/horizon-rust/horizon) - Minecraft 26.3 rewritten in Rust.
 * 【2026-12-13】[twobirdsfly / Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) - 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls
 * 【2026-12-12】[KKKKhazix / khazix-skills](https://github.com/KKKKhazix/khazix-skills) - 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents
@@ -2270,6 +2271,8 @@
 
 ## Java
 
+* 【2026-12-16】[terrakube-io / terrakube](https://github.com/terrakube-io/terrakube) - Open source IaC Automation and Collaboration Software.
+* 【2026-12-16】[SysAdminDoc / HushFacebook](https://github.com/SysAdminDoc/HushFacebook) - Hushfacebook Morphe patches for Facebook. Hide ads, suggested posts, save videos and photos, tune playback and Reels, and use a focused Marketplace mode, and much more.
 * 【2026-12-15】[hxreborn / morphe-patches](https://github.com/hxreborn/morphe-patches) - 🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.
 * 【2026-12-14】[xwtk / hmg_nemesis](https://github.com/xwtk/hmg_nemesis) - Gain control of your Hyundai Motor Group vehicle, NEMESIS provides a way to execute software as root. Compatible with Gen5W head units.
 * 【2026-12-13】[KyleBeep / Legacy-Connector](https://github.com/KyleBeep/Legacy-Connector) - Run unmodified legacy Forge mods on NeoForge 1.21.1: 1.7.10, 1.12.2 and 1.6.4 (beta); 1.2.5, 1.5.2, 1.4.7, 1.20.1 and Beta 1.7.3 (alpha). Translated at load time.
@@ -5902,6 +5905,7 @@
 
 ## Go
 
+* 【2026-12-16】[razeencheng / iosbackup](https://github.com/razeencheng/iosbackup) - A self-hosted iPhone/iPad backup tool for NAS/Linux, with USB/Wi-Fi support, scheduled backups, encryption, and notifications. 丨 自托管的 iPhone/iPad 备份工具，通过 USB 或 Wi-Fi 备份到 NAS/Linux，支持定时备份、加密和通知。
 * 【2026-12-14】[d2lang / d2](https://github.com/d2lang/d2) - D2 is a modern diagram scripting language that turns text to diagrams.
 * 【2026-12-13】[wpsec / ARTEX-Pro](https://github.com/wpsec/ARTEX-Pro) - AI 自主渗透测试系统｜百度“agent+”攻防挑战赛冠军项目 作者已停止维护该项目，仓库保存了最后一版源码，分支为：artex-native-backup。Docker 镜像与预编译 Release 均已不可用，请按照下方说明从源码在本地构建容器并运行，当前为ARTEX-Pro迭代版。
 * 【2026-12-12】[yetone / magpie](https://github.com/yetone/magpie) - Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.
@@ -6801,6 +6805,8 @@
 
 ## C
 
+* 【2026-12-16】[shirudo-dev / shirudo](https://github.com/shirudo-dev/shirudo) - eBPF-based security platform
+* 【2026-12-16】[PureDarwin / PureDarwin](https://github.com/PureDarwin/PureDarwin) - Darwin is the Open Source core of macOS, and PureDarwin is a community project to extend Darwin into a complete, usable operating system.
 * 【2026-12-15】[iDroid-Project / openiBoot](https://github.com/iDroid-Project/openiBoot) - Collaborative development of openiBoot for the iDroid Project
 * 【2026-12-15】[daijro / camoucat](https://github.com/daijro/camoucat) - 🐱 Anti-detect browser based on Mozilla's Firefox
 * 【2026-12-15】[X-F1REBALL-X / HearBridge-PS5](https://github.com/X-F1REBALL-X/HearBridge-PS5) - Play PS5 game audio on any Bluetooth headphones or earbuds. Payload for jailbroken PS5
@@ -7604,6 +7610,7 @@
 
 ## C++
 
+* 【2026-12-16】[DanielSWolf / rhubarb-lip-sync](https://github.com/DanielSWolf/rhubarb-lip-sync) - Rhubarb Lip Sync is a command-line tool that automatically creates 2D mouth animation from voice recordings. You can use it for characters in computer games, in animated cartoons, or in any other project that requires animating mouths based on existing recordings.
 * 【2026-12-15】[NuoRan / GameScrcpy](https://github.com/NuoRan/GameScrcpy) - 在 Windows 上用键盘、鼠标和手柄玩安卓手机游戏：低延迟投屏、键位映射、蓝图与 TypeScript 逻辑。Play Android games on Windows with a keyboard, a mouse and a gamepad.
 * 【2026-12-15】[mw00 / project-maya](https://github.com/mw00/project-maya) - Run GLM-5.3 (744B), DeepSeek-V4.1-Flash (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Qwen4-35B-A3B (35B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA, AMD and Intel Arc, one dashboard, OpenAI- and Anthropic-compatible API.
 * 【2026-12-15】[nyosegawa / speech.cpp](https://github.com/nyosegawa/speech.cpp) - Speech synthesis, speech recognition and voice activity detection for voice conversation, in C++ on ggml: Qwen3-TTS, Irodori-TTS, Qwen3-ASR, ReazonSpeech, parakeet and Silero VAD on Metal, Vulkan and the CPU, with an OpenAI-compatible server and live transcription.
