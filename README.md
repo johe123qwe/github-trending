@@ -7,6 +7,8 @@
 
 ## All language
 
+* 【2026-12-20】[openhackai / OpenHack](https://github.com/openhackai/OpenHack) - The #1 Open Source Pentest Harness
+* 【2026-12-20】[ZigZagBoi1 / V14.00-v14.23-Research](https://github.com/ZigZagBoi1/V14.00-v14.23-Research) - Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.
 * 【2026-12-19】[google / GNM](https://github.com/google/GNM) - An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
 * 【2026-12-19】[seemoo-lab / openhaystack](https://github.com/seemoo-lab/openhaystack) - Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.
 * 【2026-12-18】[Leonxlnx / cinetic](https://github.com/Leonxlnx/cinetic) - Cinematic launch films and motion design from code, directed by your coding agent.
@@ -2276,6 +2278,7 @@
 
 ## Java
 
+* 【2026-12-20】[apache / nullaway](https://github.com/apache/nullaway) - A tool to help eliminate NullPointerExceptions (NPEs) in your Java code with low build-time overhead
 * 【2026-12-18】[yashoncode / meetube](https://github.com/yashoncode/meetube) - MeeTube: a modern YouTube and YouTube Music client in one app, with an aesthetic liquid glass UI. No ads, background play, synced lyrics and 4K downloads, on Android phones, TVs and Android Auto.
 * 【2026-12-16】[xD3I / PZ_Optimization](https://github.com/xD3I/PZ_Optimization) - Project Zomboid Build 42 performance work: class overrides, harness, findings
 * 【2026-12-16】[terrakube-io / terrakube](https://github.com/terrakube-io/terrakube) - Open source IaC Automation and Collaboration Software.
@@ -2938,6 +2941,7 @@
 
 ## Python
 
+* 【2026-12-20】[kalil0321 / reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) - Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
 * 【2026-12-20】[Anil-matcha / open-skydive](https://github.com/Anil-matcha/open-skydive) - Open-source voice-and-screen agent. Say it, your Mac does it.
 * 【2026-12-19】[openbq-org / OpenBB](https://github.com/openbq-org/OpenBB) - Open Data Platform for analysts, quants and AI agents.
 * 【2026-12-18】[timschneeb / awesome-shizuku](https://github.com/timschneeb/awesome-shizuku) - Curated list of awesome Android apps making use of Shizuku
@@ -4830,6 +4834,7 @@
 
 ## Javascript
 
+* 【2026-12-20】[aston314 / hongguo-tv-releases](https://github.com/aston314/hongguo-tv-releases) - 红果短剧 Android TV 及webOS、Mac、Windows 、Linux正式安装包、版本信息与更新说明 Android TV,webOS,Mac,Windows,Linux app for Hongguo short dramas.
 * 【2026-12-19】[helloyanis / age-verification-bypass](https://github.com/helloyanis/age-verification-bypass) - Extension to bypass age verification on some websites
 * 【2026-12-17】[openai / community-plugins](https://github.com/openai/community-plugins) - 
 * 【2026-12-17】[soumatheusgomes / vibe-coding-toolkit](https://github.com/soumatheusgomes/vibe-coding-toolkit) - A curated, battle-tested AI-coding toolkit: Claude Code plugins, subagent orchestration, quality gates, and ready-to-copy prompts, extracted from real production use.
@@ -5924,6 +5929,8 @@
 
 ## Go
 
+* 【2026-12-20】[Silo-Server / silo-server](https://github.com/Silo-Server/silo-server) - Self-hosted media streaming server with a Go backend, React web UI, Docker deployment, transcoding, and Jellyfin-compatible APIs.
+* 【2026-12-20】[Azure / AgentBaker](https://github.com/Azure/AgentBaker) - Agent Baker is aiming to provide a centralized, portable k8s agent node provisioning lib as well as rich support on different OS image with optimized k8s binaries.
 * 【2026-12-19】[krishnassh / gophertube](https://github.com/krishnassh/gophertube) - A modern terminal user interface for searching and watching YouTube videos using mpv and chafa.
 * 【2026-12-19】[eugenioenko / ttt](https://github.com/eugenioenko/ttt) - TTT Editor (Terminal Text Tool): A real alternative to VS Code, Zed, and Sublime that runs in your terminal. A TUI that feels like GUI. Single binary, zero config.
 * 【2026-12-19】[chu0119 / Pojun](https://github.com/chu0119/Pojun) - AI 自主渗透测试 · 红队作战平台 | 多 Agent 自主推进 · 漏洞情报运营 · 后渗透与 C2 | LLM 三通道轮询 | 全程证据留痕 | 原百度攻防赛冠军项目独立演进版
@@ -6830,6 +6837,7 @@
 
 ## C
 
+* 【2026-12-20】[martin-ger / esp32_nat_router](https://github.com/martin-ger/esp32_nat_router) - An AI-enabled NAT Router/Firewall for the ESP32
 * 【2026-12-18】[MacsInSpace / mib-cluster-map](https://github.com/MacsInSpace/mib-cluster-map) - Your phone's map on the digital cluster of VW-group cars with a Harman MIB2/MIB2.5: FREE! Android Auto and Car Play (testing) maps, or turn-arrow, SD-card installer. Pulling as many other projects fixes and ideas as we can find to build support for the widest supporting range of cars. Credits below.
 * 【2026-12-17】[wasm-micro-runtime / wasm-micro-runtime](https://github.com/wasm-micro-runtime/wasm-micro-runtime) - WebAssembly Micro Runtime (WAMR)
 * 【2026-12-17】[Revivedx / SavageWindRecomp](https://github.com/Revivedx/SavageWindRecomp) - Work-in-progress static recompilation of The Legend of Zelda: Breath of the Wild (Switch, v1.9.0) for Windows and Linux. Bring your own dump: no game files, keys or dumping tools included.
@@ -7638,6 +7646,7 @@
 
 ## C++
 
+* 【2026-12-20】[ZimengXiong / PancakeSlicer](https://github.com/ZimengXiong/PancakeSlicer) - Self-hosted 3D printing slicer with a web UI, built on the OrcaSlicer engine, with non-planar slicing. Docker (amd64/arm64) + desktop.
 * 【2026-12-19】[Inginnng / EditHere](https://github.com/Inginnng/EditHere) - EditHere — 截图、写下意见、直接调整布局，把修改意图一次交给 AI。
 * 【2026-12-17】[LTSharpe / OblivionRemasteredPerformanceFix](https://github.com/LTSharpe/OblivionRemasteredPerformanceFix) - Engine-level performance fix for Oblivion Remastered (UE5): higher fps in towns, far fewer travel hitches, same image. Source, benchmark and docs.
 * 【2026-12-16】[DanielSWolf / rhubarb-lip-sync](https://github.com/DanielSWolf/rhubarb-lip-sync) - Rhubarb Lip Sync is a command-line tool that automatically creates 2D mouth animation from voice recordings. You can use it for characters in computer games, in animated cartoons, or in any other project that requires animating mouths based on existing recordings.
