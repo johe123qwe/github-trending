@@ -2278,6 +2278,8 @@
 
 ## Java
 
+* 【2026-12-21】[simbasjungles / free-my-tv](https://github.com/simbasjungles/free-my-tv) - A fast, ad-free home screen for Google TV, LG webOS and Samsung Tizen. One button to undo.
+* 【2026-12-21】[dromara / fast-request](https://github.com/dromara/fast-request) - IntelliJ IDEA plugin Fast Request
 * 【2026-12-20】[apache / nullaway](https://github.com/apache/nullaway) - A tool to help eliminate NullPointerExceptions (NPEs) in your Java code with low build-time overhead
 * 【2026-12-18】[yashoncode / meetube](https://github.com/yashoncode/meetube) - MeeTube: a modern YouTube and YouTube Music client in one app, with an aesthetic liquid glass UI. No ads, background play, synced lyrics and 4K downloads, on Android phones, TVs and Android Auto.
 * 【2026-12-16】[xD3I / PZ_Optimization](https://github.com/xD3I/PZ_Optimization) - Project Zomboid Build 42 performance work: class overrides, harness, findings
@@ -2941,6 +2943,8 @@
 
 ## Python
 
+* 【2026-12-21】[lcy362 / agnes-video-generator](https://github.com/lcy362/agnes-video-generator) - Free AI video generator — open-source & self-hosted. Text/image to 4–12s 720P clips and multi-shot stories with free TTS narration + subtitles. No subscription, no watermark, no GPU. Powered by Agnes AI.
+* 【2026-12-21】[NVIDIA / NOCA](https://github.com/NVIDIA/NOCA) - NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.
 * 【2026-12-20】[kalil0321 / reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) - Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
 * 【2026-12-20】[Anil-matcha / open-skydive](https://github.com/Anil-matcha/open-skydive) - Open-source voice-and-screen agent. Say it, your Mac does it.
 * 【2026-12-19】[openbq-org / OpenBB](https://github.com/openbq-org/OpenBB) - Open Data Platform for analysts, quants and AI agents.
@@ -4834,6 +4838,7 @@
 
 ## Javascript
 
+* 【2026-12-21】[InukaAsith / TwinDesk](https://github.com/InukaAsith/TwinDesk) - All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.
 * 【2026-12-20】[aston314 / hongguo-tv-releases](https://github.com/aston314/hongguo-tv-releases) - 红果短剧 Android TV 及webOS、Mac、Windows 、Linux正式安装包、版本信息与更新说明 Android TV,webOS,Mac,Windows,Linux app for Hongguo short dramas.
 * 【2026-12-19】[helloyanis / age-verification-bypass](https://github.com/helloyanis/age-verification-bypass) - Extension to bypass age verification on some websites
 * 【2026-12-17】[openai / community-plugins](https://github.com/openai/community-plugins) - 
@@ -6837,6 +6842,7 @@
 
 ## C
 
+* 【2026-12-21】[onomondo / onomondo-uicc](https://github.com/onomondo/onomondo-uicc) - Onomondo UICC - a software implementation of SIM/UICC/USIM
 * 【2026-12-20】[martin-ger / esp32_nat_router](https://github.com/martin-ger/esp32_nat_router) - An AI-enabled NAT Router/Firewall for the ESP32
 * 【2026-12-18】[MacsInSpace / mib-cluster-map](https://github.com/MacsInSpace/mib-cluster-map) - Your phone's map on the digital cluster of VW-group cars with a Harman MIB2/MIB2.5: FREE! Android Auto and Car Play (testing) maps, or turn-arrow, SD-card installer. Pulling as many other projects fixes and ideas as we can find to build support for the widest supporting range of cars. Credits below.
 * 【2026-12-17】[wasm-micro-runtime / wasm-micro-runtime](https://github.com/wasm-micro-runtime/wasm-micro-runtime) - WebAssembly Micro Runtime (WAMR)
@@ -7646,6 +7652,7 @@
 
 ## C++
 
+* 【2026-12-21】[IPADS-SAI / Mobiinfer-Android](https://github.com/IPADS-SAI/Mobiinfer-Android) - MobiInfer runs 35B-A3B-class MoE models fully on-device on the Qualcomm Hexagon NPU, streaming experts from flash with prefetch scheduling and speculative speculation.
 * 【2026-12-20】[ZimengXiong / PancakeSlicer](https://github.com/ZimengXiong/PancakeSlicer) - Self-hosted 3D printing slicer with a web UI, built on the OrcaSlicer engine, with non-planar slicing. Docker (amd64/arm64) + desktop.
 * 【2026-12-19】[Inginnng / EditHere](https://github.com/Inginnng/EditHere) - EditHere — 截图、写下意见、直接调整布局，把修改意图一次交给 AI。
 * 【2026-12-17】[LTSharpe / OblivionRemasteredPerformanceFix](https://github.com/LTSharpe/OblivionRemasteredPerformanceFix) - Engine-level performance fix for Oblivion Remastered (UE5): higher fps in towns, far fewer travel hitches, same image. Source, benchmark and docs.
@@ -8430,6 +8437,7 @@
 
 ## C#
 
+* 【2026-12-21】[bulaofen0036-coder / TIA_Portal_Openness_MCP](https://github.com/bulaofen0036-coder/TIA_Portal_Openness_MCP) - Drive Siemens TIA Portal V20/V21 (STEP 7, WinCC Unified) from any MCP client — create projects, generate PLC & HMI, compile & diagnose. Prebuilt runtime, no Openness coding required.
 * 【2026-12-19】[Fable2Recomp / Fable-Return-to-Albion](https://github.com/Fable2Recomp/Fable-Return-to-Albion) - A Fable 2 & 3 Remake
 * 【2026-12-16】[Facepunch / sbox-mounts](https://github.com/Facepunch/sbox-mounts) - 
 * 【2026-12-15】[MrJackSpade / SuperMetroidDecomp](https://github.com/MrJackSpade/SuperMetroidDecomp) - 
@@ -9236,6 +9244,7 @@
 
 ## Html
 
+* 【2026-12-21】[op7418 / guizang-social-card-skill](https://github.com/op7418/guizang-social-card-skill) - 🪧 Claude Code / Codex skill — generate Xiaohongshu carousels & WeChat 21:9+1:1 cover pairs. Editorial × Swiss visual systems, 28 layouts, 10 themes, single-file HTML → PNG. 小红书图文 + 公众号封面对
 * 【2026-12-18】[kaankiziltug / logo-design-skill](https://github.com/kaankiziltug/logo-design-skill) - A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG craft, testing tools and a 1,400+ logo reference library.
 * 【2026-12-16】[deanpeters / Product-Manager-Skills](https://github.com/deanpeters/Product-Manager-Skills) - Product Management skills framework built on battle-tested methods for Claude Code, Cowork, Codex, and AI agents.
 * 【2026-12-15】[UnderleveledBuilder / awesome-short-drama-skills](https://github.com/UnderleveledBuilder/awesome-short-drama-skills) - AI 短剧 · 漫剧 Skill（技能包）精选：剧本、改编、分镜、Seedance / 可灵 / MiniMax 视频提示词，千问、豆包、龙虾 OpenClaw、WorkBuddy、Claude Code、Codex 等智能体可用 | Curated agent skills for AI short drama, micro drama / microdrama, vertical drama and manju (AI comic drama): screenwriting, storyboards, Seedance / Kling / MiniMax video prompts
@@ -10968,6 +10977,7 @@
 
 ## Unknown
 
+* 【2026-12-21】[AgentPhone-AI / skills](https://github.com/AgentPhone-AI/skills) - AgentPhone plugin for Claude Code — phone calls, SMS, and voice for AI agents
 * 【2026-12-18】[VoltAgent / claude-code-skills](https://github.com/VoltAgent/claude-code-skills) - Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.
 * 【2026-12-15】[JoasASantos / Offensive-Security-AI-Models](https://github.com/JoasASantos/Offensive-Security-AI-Models) - Uncensored AI models or those fine-tuned for cybersecurity tasks.
 * 【2026-12-15】[yihui-dev / awesome-opus5-5-videos](https://github.com/yihui-dev/awesome-opus5-5-videos) - A growing collection of viral videos made with Claude Opus 5.5 and the prompts behind them. Watch each original next to a live remake on Skillry. Updated regularly.
