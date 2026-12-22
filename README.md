@@ -7,6 +7,7 @@
 
 ## All language
 
+* 【2026-12-22】[anomalyco / rune](https://github.com/anomalyco/rune) - Rune: Native UI framework
 * 【2026-12-20】[openhackai / OpenHack](https://github.com/openhackai/OpenHack) - The #1 Open Source Pentest Harness
 * 【2026-12-20】[ZigZagBoi1 / V14.00-v14.23-Research](https://github.com/ZigZagBoi1/V14.00-v14.23-Research) - Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.
 * 【2026-12-19】[google / GNM](https://github.com/google/GNM) - An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
