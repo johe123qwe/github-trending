@@ -4845,6 +4845,7 @@
 
 ## Javascript
 
+* 【2026-12-25】[elvisc06 / antigravity-context-viewer](https://github.com/elvisc06/antigravity-context-viewer) - Real-time context window inspector, 5H/7D model quota tracker, multi-account auto-switcher, generation speed & 52-week token analytics for Google Antigravity Desktop & CLI (21 UI languages).
 * 【2026-12-24】[RxinnotRstar / Rxinns-video-museum](https://github.com/RxinnotRstar/Rxinns-video-museum) - 收录某些奇怪的视频。
 * 【2026-12-22】[wheresryan22 / anatomy](https://github.com/wheresryan22/anatomy) - An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.
 * 【2026-12-21】[InukaAsith / TwinDesk](https://github.com/InukaAsith/TwinDesk) - All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.
