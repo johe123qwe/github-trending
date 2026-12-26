@@ -2950,6 +2950,9 @@
 
 ## Python
 
+* 【2026-12-26】[googlecolab / colab-mcp](https://github.com/googlecolab/colab-mcp) - An MCP server for interacting with Google Colab
+* 【2026-12-26】[yushui2022 / Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) - Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).
+* 【2026-12-26】[gptme / gptme](https://github.com/gptme/gptme) - Your agent in your terminal, equipped with local tools: writes code, uses the terminal, browses the web. Make your own persistent autonomous agent on top!
 * 【2026-12-25】[nv-tlabs / kimodo](https://github.com/nv-tlabs/kimodo) - Official implementation of Kimodo, a kinematic motion diffusion model for high-quality human(oid) motion generation.
 * 【2026-12-25】[sergebulaev / linkedin-skills](https://github.com/sergebulaev/linkedin-skills) - Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.
 * 【2026-12-25】[apple-aiml-research / ml-sharp](https://github.com/apple-aiml-research/ml-sharp) - Sharp Monocular View Synthesis in Less Than a Second
@@ -4851,6 +4854,7 @@
 
 ## Javascript
 
+* 【2026-12-26】[MyLuxy / overdrive](https://github.com/MyLuxy/overdrive) - Overdrive, a PS5 homebrew game store with 3,000+ games.
 * 【2026-12-25】[lemomo-ai / lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) - A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的
 * 【2026-12-25】[elvisc06 / antigravity-context-viewer](https://github.com/elvisc06/antigravity-context-viewer) - Real-time context window inspector, 5H/7D model quota tracker, multi-account auto-switcher, generation speed & 52-week token analytics for Google Antigravity Desktop & CLI (21 UI languages).
 * 【2026-12-24】[RxinnotRstar / Rxinns-video-museum](https://github.com/RxinnotRstar/Rxinns-video-museum) - 收录某些奇怪的视频。
@@ -6861,6 +6865,8 @@
 
 ## C
 
+* 【2026-12-26】[mamcjr / BOTWRecompAndroid](https://github.com/mamcjr/BOTWRecompAndroid) - Static recompilation of The Legend of Zelda: Breath of the Wild (Switch 1.0.0 / 1.6.0 / 1.8.2) for Android - no game files included
+* 【2026-12-26】[smartdns / smartdns](https://github.com/smartdns/smartdns) - A local DNS server to obtain the fastest website IP for the best Internet experience, support DoT, DoH, DoQ. 一个本地DNS服务器，获取最快的网站IP，获得最佳上网体验，支持DoH，DoT，DoQ。
 * 【2026-12-24】[EthanArbuckle / fairplay-decrypt](https://github.com/EthanArbuckle/fairplay-decrypt) - Offline FairPlay App Store IPA decryption with independent key derivation
 * 【2026-12-22】[AOMediaCodec / SVT-AV2](https://github.com/AOMediaCodec/SVT-AV2) - SVT-AV2 is an open-source software encoder for AV2, the video coding format of the Alliance for Open Media (AOMedia). It consists of the encoder library and the command-line application, both named svtav2.
 * 【2026-12-22】[Zagitta / gpu-unlock](https://github.com/Zagitta/gpu-unlock) - Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput
@@ -7674,6 +7680,8 @@
 
 ## C++
 
+* 【2026-12-26】[ItsJokerZz / nexHEN](https://github.com/ItsJokerZz/nexHEN) - A homebrew enabler for PS4 and PS5 with various features built from the ground up thanks to open source projects.
+* 【2026-12-26】[EstebanPdN / twilight-princess-3d](https://github.com/EstebanPdN/twilight-princess-3d) - Twilight Princess 3D: native New Nintendo 3DS port of The Legend of Zelda: Twilight Princess, with stereoscopic 3D, gyroscope aiming and a dual-screen interface.
 * 【2026-12-24】[islandmed / SculptForge](https://github.com/islandmed/SculptForge) - Free, open-source 3D sculpting for Windows, macOS and Linux: dense meshes, remeshing, painting, built-in AI (image/text to 3D), Send to Unreal, game-ready LODs, Gaussian splats and OpenUSD. Mobile apps for Google Play and the App Store are coming soon.
 * 【2026-12-21】[IPADS-SAI / Mobiinfer-Android](https://github.com/IPADS-SAI/Mobiinfer-Android) - MobiInfer runs 35B-A3B-class MoE models fully on-device on the Qualcomm Hexagon NPU, streaming experts from flash with prefetch scheduling and speculative speculation.
 * 【2026-12-20】[ZimengXiong / PancakeSlicer](https://github.com/ZimengXiong/PancakeSlicer) - Self-hosted 3D printing slicer with a web UI, built on the OrcaSlicer engine, with non-planar slicing. Docker (amd64/arm64) + desktop.
@@ -10068,6 +10076,7 @@
 
 ## Css
 
+* 【2026-12-26】[ATSDopi / TheStudentRepo](https://github.com/ATSDopi/TheStudentRepo) - 🎓 The ultimate student resource list — every student discount, credit, freebie and free tool, sorted by category and country, with the verification method for each offer.
 * 【2026-12-19】[AbdelStark / awesome-jepa](https://github.com/AbdelStark/awesome-jepa) - Curated resources for JEPA (Joint Embedding Predictive Architecture) world models and self-supervised learning
 * 【2026-12-17】[B00merang-Project / Windows-10-Dark](https://github.com/B00merang-Project/Windows-10-Dark) - Dark variant of Windows 10 theme
 * 【2026-12-16】[jxl-community / jxl-community.github.io](https://github.com/jxl-community/jxl-community.github.io) - JPEG XL community website
