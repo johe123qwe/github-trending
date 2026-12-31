@@ -2957,6 +2957,7 @@
 
 ## Python
 
+* 【2026-12-31】[uernamezzj / WorkBuddy-Prompt-Patcher](https://github.com/uernamezzj/WorkBuddy-Prompt-Patcher) - WorkBuddy desktop client system prompt backup/patching/customization tool
 * 【2026-12-29】[MatthewPDingle / GTOpen](https://github.com/MatthewPDingle/GTOpen) - GTOpen — open-source GTO poker solver: heads-up postflop CFR (CPU/CUDA), multiway Preflop Lab with limps & any sizings, player profiling & max-exploitation. Rust + zero-install web UI.
 * 【2026-12-27】[DenisSergeevitch / ex-ussr-kinship-research](https://github.com/DenisSergeevitch/ex-ussr-kinship-research) - Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language.
 * 【2026-12-27】[mattprusak / autoresearch-genealogy](https://github.com/mattprusak/autoresearch-genealogy) - Structured prompts, vault templates, and archive guides for AI-assisted genealogy research. Built for Claude Code.
@@ -4864,6 +4865,7 @@
 
 ## Javascript
 
+* 【2026-12-31】[Ebony-Vinyl / dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) - 无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择
 * 【2026-12-30】[heydamir / unslop](https://github.com/heydamir/unslop) - A Claude skill that turns vibecoded, AI-looking UI into a designed interface
 * 【2026-12-29】[kingcharleslzy-ai / dsh-purge](https://github.com/kingcharleslzy-ai/dsh-purge) - dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。
 * 【2026-12-28】[DaxPerera / after-effects-mcp](https://github.com/DaxPerera/after-effects-mcp) - MCP Server for Adobe After Effects. Enables remote control (compositions, text, shapes, solids, properties) via the Model Context Protocol using ExtendScript.
@@ -10110,6 +10112,7 @@
 
 ## Css
 
+* 【2026-12-31】[Orange-OpenSource / Orange-Boosted-Bootstrap](https://github.com/Orange-OpenSource/Orange-Boosted-Bootstrap) - OUDS Web is an accessible, ergonomic and Orange branded framework based on Orange Unified Design System and Bootstrap
 * 【2026-12-26】[ATSDopi / TheStudentRepo](https://github.com/ATSDopi/TheStudentRepo) - 🎓 The ultimate student resource list — every student discount, credit, freebie and free tool, sorted by category and country, with the verification method for each offer.
 * 【2026-12-19】[AbdelStark / awesome-jepa](https://github.com/AbdelStark/awesome-jepa) - Curated resources for JEPA (Joint Embedding Predictive Architecture) world models and self-supervised learning
 * 【2026-12-17】[B00merang-Project / Windows-10-Dark](https://github.com/B00merang-Project/Windows-10-Dark) - Dark variant of Windows 10 theme
