@@ -7,6 +7,8 @@
 
 ## All language
 
+* 【2027-01-02】[anefzaoui / misterdownloadmanager](https://github.com/anefzaoui/misterdownloadmanager) - misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux
+* 【2027-01-02】[storytold / craft-anything](https://github.com/storytold/craft-anything) - Craft Anything: understand how any software works, and craft your own.
 * 【2026-12-30】[physicsdolphin / nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker) - UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.
 * 【2026-12-29】[shinyobjectz / raea](https://github.com/shinyobjectz/raea) - Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.
 * 【2026-12-28】[thisnick / agent-wechat](https://github.com/thisnick/agent-wechat) - Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端
@@ -2957,6 +2959,9 @@
 
 ## Python
 
+* 【2027-01-02】[NVIDIA / NVFlare](https://github.com/NVIDIA/NVFlare) - NVIDIA Federated Learning Application Runtime Environment
+* 【2027-01-02】[ShinMegamiBoson / lookatmyquant](https://github.com/ShinMegamiBoson/lookatmyquant) - Quantization compiler and Apple Silicon (MLX/Swift) + NVIDIA CUDA runtimes for trellis-quantized LLMs, flash-split mobile models, Turbo4 speculative decoding, and local Sentinel monitors
+* 【2027-01-02】[aicodedecode / awesome-muse-skills](https://github.com/aicodedecode/awesome-muse-skills) - 3,485 agent awesome skills for Muse & other AI agents — 960 originals + 2,535 curated in SKILL.md. Works with Muse, Claude, ChatGPT, Grok, Antigravity. Safety-reviewed & free, by Abhit Tomar · museaicodes.com
 * 【2027-01-01】[awarexone / Agentic-Bug-Hunter](https://github.com/awarexone/Agentic-Bug-Hunter) - AI-powered bug bounty hunting toolkit that works with or without subscription.
 * 【2026-12-31】[uernamezzj / WorkBuddy-Prompt-Patcher](https://github.com/uernamezzj/WorkBuddy-Prompt-Patcher) - WorkBuddy desktop client system prompt backup/patching/customization tool
 * 【2026-12-29】[MatthewPDingle / GTOpen](https://github.com/MatthewPDingle/GTOpen) - GTOpen — open-source GTO poker solver: heads-up postflop CFR (CPU/CUDA), multiway Preflop Lab with limps & any sizings, player profiling & max-exploitation. Rust + zero-install web UI.
@@ -5973,6 +5978,7 @@
 
 ## Go
 
+* 【2027-01-02】[glincker / levelrail](https://github.com/glincker/levelrail) - Open source self-hosted PaaS: a Vercel, Heroku and Coolify alternative for your own servers. git push deploys, previews, rollbacks, free HTTPS, databases, backups and a built-in MCP server. About 288 MiB RAM at idle.
 * 【2027-01-01】[GetStream / Agents](https://github.com/GetStream/Agents) - Quickly build text, voice and video agents. Fast, Go based Agent backend with SDKs for every language. Sensible defaults for search, knowledge, skills, telephony, sandboxes, memory and persistence. Sovereign AI. Take control of your AI.
 * 【2026-12-29】[t8y2 / motty](https://github.com/t8y2/motty) - SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.
 * 【2026-12-28】[2hjaito / davish](https://github.com/2hjaito/davish) - Your server, as a desktop. A lightweight SSH client with an OS-like UI, for macOS, Windows, Linux, Android and iOS. Nothing to install on the server.
@@ -6888,6 +6894,7 @@
 
 ## C
 
+* 【2027-01-02】[knutwurst / ps5-patchdl](https://github.com/knutwurst/ps5-patchdl) - Official updates for your PS5 and PS4 games, from any browser. PatchDL runs on the PS5, finds the newest update for every installed game, downloads it with parallel connections and resume, and installs it on the console. Web UI for phone, laptop and TV, plus a home-screen tile. Runs on firmware 1.00 to 13.60.
 * 【2027-01-01】[06066060606060 / t2can-universal-unlock](https://github.com/06066060606060/t2can-universal-unlock) - 
 * 【2027-01-01】[valentderah / totk-pc-recomp](https://github.com/valentderah/totk-pc-recomp) - Static recompilation of The Legend of Zelda: Tears of the Kingdom to native Windows and Linux x86-64, with a Vulkan renderer. Game files not included.
 * 【2027-01-01】[morerokk / MHGURecomp](https://github.com/morerokk/MHGURecomp) - A native PC port of Monster Hunter Generations Ultimate. Requires the game's files to play or build.
@@ -7711,6 +7718,8 @@
 
 ## C++
 
+* 【2027-01-02】[zortos293 / Lichii](https://github.com/zortos293/Lichii) - Nintendo Switch 1/2 emulator
+* 【2027-01-02】[saschb2b / Dungeons-of-Infinity-and-Beyond](https://github.com/saschb2b/Dungeons-of-Infinity-and-Beyond) - Dungeons of Infinity in HD-2D, with a new dungeon every run. One app for many systems with multiplayer support.
 * 【2027-01-02】[saschb2b / The-Legend-of-Zelda-Dungeons-of-Infinity-and-Beyond](https://github.com/saschb2b/The-Legend-of-Zelda-Dungeons-of-Infinity-and-Beyond) - Dungeons of Infinity in HD-2D, with a new dungeon every run. One app for many systems with multiplayer support.
 * 【2027-01-01】[mw00 / MayaEngine](https://github.com/mw00/MayaEngine) - An inference engine that runs large language models locally on NVIDIA, AMD, and Intel hardware you already own.
 * 【2026-12-30】[OpenBoard-org / OpenBoard](https://github.com/OpenBoard-org/OpenBoard) - OpenBoard is a cross-platform interactive whiteboard application intended for use in a classroom setting.
@@ -9320,6 +9329,7 @@
 
 ## Html
 
+* 【2027-01-02】[enesozturk / dimensional-drawing](https://github.com/enesozturk/dimensional-drawing) - Create Apple style dimensional drawings of UI components.
 * 【2027-01-01】[artemnovitckii / claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) - Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type a skill name and your idea.
 * 【2026-12-30】[Barty-Bart / motion-graphics](https://github.com/Barty-Bart/motion-graphics) - Motion-graphics skills for Claude Code and Codex.
 * 【2026-12-30】[datawhalechina / agent-learning-hub](https://github.com/datawhalechina/agent-learning-hub) - AI Agent 学习路线与资料库收集
@@ -10124,6 +10134,7 @@
 
 ## Css
 
+* 【2027-01-02】[CreArts-Community / CreArts-Discord](https://github.com/CreArts-Community/CreArts-Discord) - Discord Theme | v3.0.3 | by Corellan
 * 【2026-12-31】[Orange-OpenSource / Orange-Boosted-Bootstrap](https://github.com/Orange-OpenSource/Orange-Boosted-Bootstrap) - OUDS Web is an accessible, ergonomic and Orange branded framework based on Orange Unified Design System and Bootstrap
 * 【2026-12-26】[ATSDopi / TheStudentRepo](https://github.com/ATSDopi/TheStudentRepo) - 🎓 The ultimate student resource list — every student discount, credit, freebie and free tool, sorted by category and country, with the verification method for each offer.
 * 【2026-12-19】[AbdelStark / awesome-jepa](https://github.com/AbdelStark/awesome-jepa) - Curated resources for JEPA (Joint Embedding Predictive Architecture) world models and self-supervised learning
