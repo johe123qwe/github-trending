@@ -7711,6 +7711,7 @@
 
 ## C++
 
+* 【2027-01-02】[saschb2b / The-Legend-of-Zelda-Dungeons-of-Infinity-and-Beyond](https://github.com/saschb2b/The-Legend-of-Zelda-Dungeons-of-Infinity-and-Beyond) - Dungeons of Infinity in HD-2D, with a new dungeon every run. One app for many systems with multiplayer support.
 * 【2027-01-01】[mw00 / MayaEngine](https://github.com/mw00/MayaEngine) - An inference engine that runs large language models locally on NVIDIA, AMD, and Intel hardware you already own.
 * 【2026-12-30】[OpenBoard-org / OpenBoard](https://github.com/OpenBoard-org/OpenBoard) - OpenBoard is a cross-platform interactive whiteboard application intended for use in a classroom setting.
 * 【2026-12-28】[XRPLF / xrpld](https://github.com/XRPLF/xrpld) - Decentralized cryptocurrency blockchain daemon implementing the XRP Ledger protocol in C++
